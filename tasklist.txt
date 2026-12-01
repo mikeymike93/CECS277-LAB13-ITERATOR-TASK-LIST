@@ -1,0 +1,7 @@
+Finish Python Assignment,12/05/2026,2
+Buy Groceries,11/30/2026,3
+Study for Final Exam,12/02/2026,1
+Submit Timesheet,12/01/2026,2
+Review Lecture Notes,12/02/2026,3
+Doctor's Appointment,12/08/2026,2
+Complete Group Project,12/05/2026,1
